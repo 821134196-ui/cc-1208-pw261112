@@ -1,0 +1,9 @@
+scenario,policy,requests,arrival_rate,correct_requests,incorrect_requests,mean_latency,p50_latency,p95_latency,p99_latency,max_latency,stem_peak_act_bytes,head_peak_act_bytes,host_peak_bytes,global_peak_bytes,touched_peak_bytes,bus_busy_ticks,retransmissions,mailbox_overwrites,backpressure_events,recomputed_stem_ticks,horizon_ticks,memory_leak_bytes
+baseline,retain,80,0.42,80,0,5.039,4.819,6.874,7.853,7.853,512,256,0,9280,9536,64.0,0,0,0,0.0,1e+18,0
+baseline,offload,80,0.42,80,0,7.453,6.888,11.48,12.364,12.364,512,384,512,9664,10304,128.0,0,0,0,0.0,1e+18,0
+baseline,recompute,80,0.42,80,0,4.659,4.591,6.357,7.109,7.109,0,512,320,21952,16128,32.0,0,0,0,80.0,1e+18,0
+baseline,overwrite,80,0.42,15,65,7.453,6.888,11.48,12.364,12.364,512,384,512,9664,10304,128.0,0,65,0,0.0,1e+18,0
+stress,retain,80,0.42,80,0,6.179,5.399,12.449,15.841,15.841,768,384,0,9664,9920,73.6,12,0,4,0.0,165.74,0
+stress,offload,80,0.42,80,0,11.231,11.718,17.427,18.751,18.751,768,384,640,10176,10688,145.6,22,0,8,0.0,173.91,0
+stress,recompute,80,0.42,80,0,4.659,4.591,6.357,7.109,7.109,0,512,320,22080,16128,36.8,12,0,0,80.0,165.76,0
+stress,overwrite,80,0.42,9,71,11.231,11.718,17.427,18.751,18.751,768,384,640,10176,10688,145.6,22,71,8,0.0,173.91,0
